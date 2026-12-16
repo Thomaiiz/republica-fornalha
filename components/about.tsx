@@ -13,6 +13,7 @@ const photos = [
   { src: "/fornalha/herois.jpg", alt: "Fornalha de heróis" },
   { src: "/fornalha/galera-bandeira.jpg", alt: "Galera reunida com a bandeira" },
   { src: "/fornalha/bandeira-campo.jpg", alt: "Galera com a bandeira no campo" },
+  { src: "/fornalha/galera-fantasias.jpg", alt: "Galera da Fornalha fantasiada" },
 ]
 
 export function About() {

@@ -8,6 +8,7 @@ const images = [
   { src: "/fornalha/bandeira.jpg", alt: "Fornalha" },
   { src: "/fornalha/galera-1.jpg", alt: "Moradores" },
   { src: "/fornalha/piscina.jpg", alt: "Festa na piscina" },
+  { src: "/fornalha/trio-fornalha.jpg", alt: "Moradores com a camisa da Fornalha" },
 ]
 
 export function Gallery() {

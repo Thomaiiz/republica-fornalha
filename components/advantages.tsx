@@ -10,7 +10,9 @@ const housePhotos = [
   { src: "/casa/casa-cozinha.jpg", alt: "Cozinha" },
   { src: "/casa/casa-churrasqueira.jpg", alt: "Área de churrasqueira" },
   { src: "/casa/casa-lavanderia.jpg", alt: "Lavanderia" },
-  { src: "/casa/casa-quarto.jpg", alt: "Quarto" },
+  { src: "/casa/casa-quarto.jpg", alt: "Quarto 1" },
+  { src: "/casa/casa-quarto-2.jpg", alt: "Quarto 2" },
+  { src: "/casa/casa-banheiro.jpg", alt: "Banheiro" },
   { src: "/casa/casa-estudos.jpg", alt: "Sala de estudos" },
 ]
 
