@@ -20,7 +20,7 @@ export function Contact() {
     e.preventDefault()
     setIsSubmitting(true)
 
-    const whatsappNumber = "5519999060074"
+    const whatsappNumber = "5514999022129"
     const message = `Olá! Meu nome é ${formData.name}.%0A%0ATelefone: ${formData.phone}%0A%0ACurso: ${formData.course}`
 
     const link = `https://wa.me/${whatsappNumber}?text=${message}`
@@ -73,12 +73,12 @@ export function Contact() {
                   <div>
                     <p className="font-medium text-foreground">WhatsApp</p>
                     <a
-                      href="https://wa.me/5519999060074"
+                      href="https://wa.me/5514999022129"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="text-muted-foreground hover:text-primary transition-colors"
                     >
-                      (19) 99906-0074
+                      (14) 99902-2129
                     </a>
                   </div>
                 </div>
