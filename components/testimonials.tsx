@@ -9,19 +9,19 @@ const parties = [
   {
     name: "Chamae que o Pai tá Loko",
     description:
-      "A festa mais insana da Fornalha. Uma noite de muita energia e diversão que todo universitário precisa viver.",
+      "A maior festa de Araraquara, organizada pela Fornalha junto com a Rep Pardieiro. Palco gigante, atrações de peso e a cidade inteira reunida num dia que ninguém esquece.",
     image: "/fornalha/equipe-chamae.jpg",
     icon: Flame,
   },
   {
     name: "Independência das Repúblicas",
-    description: "Celebração da liberdade universitária. Todas as repúblicas se reúnem para uma festa épica.",
+    description: "A festa da espuma das repúblicas de Araraquara, já na 17ª edição. Uma tarde inteira de espuma, música e as reps reunidas no mesmo lugar.",
     image: "/fornalha/independencia.jpg",
     icon: Flag,
   },
   {
     name: "Tchau Pra Quem Namora",
-    description: "A festa dos solteiros! Se você está livre, essa é a sua noite. Diversão garantida.",
+    description: "A festa mais romântica do ano, no Dia dos Namorados. Open bar a noite toda pra quem prefere comemorar com a galera, já na 3ª edição.",
     image: "/fornalha/tchau-pra-quem-namora.jpg",
     icon: Heart,
   },
