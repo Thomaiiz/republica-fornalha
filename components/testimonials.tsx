@@ -16,7 +16,7 @@ const parties = [
   {
     name: "Independência das Repúblicas",
     description: "Celebração da liberdade universitária. Todas as repúblicas se reúnem para uma festa épica.",
-    image: "/fornalha/pintados.jpg",
+    image: "/fornalha/independencia.jpg",
     icon: Flag,
   },
   {
