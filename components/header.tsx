@@ -11,7 +11,7 @@ const navItems = [
   { name: "Sobre", href: "#sobre" },
   { name: "Casa", href: "#casa" },
   { name: "Festas", href: "#festas" },
-  { name: "Momentos", href: "#galeria" },
+  { name: "Momentos", href: "#momentos" },
   { name: "Contato", href: "#contato" },
 ]
 
