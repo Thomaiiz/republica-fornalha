@@ -7,7 +7,6 @@ const images = [
   { src: "/fornalha/missbixo-2.jpg", alt: "Anjinhos" },
   { src: "/fornalha/bandeira.jpg", alt: "Fornalha" },
   { src: "/fornalha/galera-1.jpg", alt: "Moradores" },
-  { src: "/fornalha/missbixo-3.jpg", alt: "Miss Bixo" },
   { src: "/fornalha/piscina.jpg", alt: "Festa na piscina" },
 ]
 

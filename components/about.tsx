@@ -7,8 +7,6 @@ import { Flame, Users, GraduationCap, Heart, ChevronLeft, ChevronRight, Home } f
 const photos = [
   { src: "/fornalha/pintados.jpg", alt: "Galera da Fornalha pintada" },
   { src: "/fornalha/bandeira.jpg", alt: "Bandeira da Fornalha" },
-  { src: "/fornalha/missbixo-3.jpg", alt: "Miss Bixo" },
-  { src: "/fornalha/equipe-chamae.jpg", alt: "Equipe no palco" },
   { src: "/fornalha/meninas-bandeira.jpg", alt: "Meninas da Fornalha" },
   { src: "/fornalha/galera-25-anos.jpg", alt: "Galera dos 25 anos" },
   { src: "/fornalha/fornalha-2001.jpg", alt: "FORNALHA 2001" },

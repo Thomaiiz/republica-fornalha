@@ -2,7 +2,7 @@
 
 import { useState } from "react"
 import Image from "next/image"
-import { ChevronLeft, ChevronRight, PartyPopper, Flame, Flag, Heart, Shirt } from "lucide-react"
+import { ChevronLeft, ChevronRight, PartyPopper, Flame, Flag, Heart } from "lucide-react"
 import { Button } from "@/components/ui/button"
 
 const parties = [
@@ -25,16 +25,11 @@ const parties = [
     image: "/fornalha/tchau-pra-quem-namora.jpg",
     icon: Heart,
   },
-  {
-    name: "Fogo na Roupa",
-    description: "A festa temática da Fornalha! Vista sua melhor roupa e venha queimar a pista de dança com a gente.",
-    image: "/fornalha/palco-chamae.jpg",
-    icon: Shirt,
-  },
 ]
 
 export function Testimonials() {
   const [startIndex, setStartIndex] = useState(0)
+  const hasMore = parties.length > 3
 
   const nextSlide = () => {
     setStartIndex((prev) => (prev + 1) % parties.length)
@@ -46,7 +41,7 @@ export function Testimonials() {
 
   const getVisibleParties = () => {
     const visible = []
-    for (let i = 0; i < 3; i++) {
+    for (let i = 0; i < Math.min(3, parties.length); i++) {
       visible.push(parties[(startIndex + i) % parties.length])
     }
     return visible
@@ -67,6 +62,7 @@ export function Testimonials() {
         <div className="relative max-w-6xl mx-auto">
           <div className="flex items-center gap-4">
             {/* Seta esquerda */}
+            {hasMore && (
             <Button
               variant="outline"
               size="icon"
@@ -75,6 +71,7 @@ export function Testimonials() {
             >
               <ChevronLeft className="w-6 h-6" />
             </Button>
+            )}
 
             {/* Cards */}
             <div className="flex-1 grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -109,6 +106,7 @@ export function Testimonials() {
             </div>
 
             {/* Seta direita */}
+            {hasMore && (
             <Button
               variant="outline"
               size="icon"
@@ -117,10 +115,11 @@ export function Testimonials() {
             >
               <ChevronRight className="w-6 h-6" />
             </Button>
+            )}
           </div>
 
           {/* Setas mobile */}
-          <div className="flex justify-center gap-4 mt-6 md:hidden">
+          <div className={`flex justify-center gap-4 mt-6 md:hidden ${hasMore ? "" : "!hidden"}`}>
             <Button
               variant="outline"
               size="icon"
